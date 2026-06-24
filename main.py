@@ -5,6 +5,9 @@ Entry point to run the customer support workflow from the terminal.
 
 from typing import Dict
 from graph import app
+from rag.retriever import ingest_faqs
+
+ingest_faqs()
 
 
 def run_customer_support(query: str) -> Dict[str, str]:
